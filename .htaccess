@@ -1,0 +1,11 @@
+DirectoryIndex index.php
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+</IfModule>
+
+# Protect data folder
+<FilesMatch "\.(db|sqlite)$">
+  Require all denied
+</FilesMatch>
